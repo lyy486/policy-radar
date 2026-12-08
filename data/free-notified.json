@@ -73,7 +73,9 @@
     "c43abee5cc4bd2197cdc11d883618d6c7ae5e4fedb88258dec0902cfd824c85e",
     "45ac7c7cacc7a5a3cc90771415786b6ac8bc89900f5750f4d3a83e9d74a8841d",
     "e0c459e5663c1f97b019bb211c7d358d1dce6bcf68f249e60e046a0fe04b2723",
-    "3ff9a68408ea3a97986b323684c5818898544e1d53f19a9effc666500e0c1eef"
+    "3ff9a68408ea3a97986b323684c5818898544e1d53f19a9effc666500e0c1eef",
+    "9a24fed005e9eccea34973cd117c59721f7371231156f5ad6969467a7b8083ce",
+    "9fecdeb177979f2bddefbceaa30b4aee8e7d00c90ec483467b2db5910402de01"
   ],
   "initializedAt": "2026-09-26T18:18:30.072Z",
   "initializedSourceIds": [
@@ -97,5 +99,5 @@
     "yushu-education-notices",
     "nong-an-education-notices"
   ],
-  "updatedAt": "2026-12-03T13:26:07.699Z"
+  "updatedAt": "2026-12-08T07:44:27.144Z"
 }
